@@ -11,9 +11,10 @@
 
 ### Selected Projects
 - **[Fraud-Detection-Autoencoder](https://github.com/srinath-46/Fraud-Detection-Autoencoder)** — Unsupervised PyTorch anomaly detection & Streamlit console (`Python`, `PyTorch`)
-- **[SentinelIQ-](https://github.com/srinath-46/SentinelIQ-)** — Insider threat & sensitive data-leak detection (`Cybersecurity`, `ML`)
-- **[shield-x](https://github.com/srinath-46/shield-x)** — Workplace safety monitoring platform (`TypeScript`, `IoT`)
-- **[coding-platform](https://github.com/srinath-46/coding-platform)** — Interactive coding platform (`JavaScript`)
+- **[SentinelIQ](https://github.com/srinath-46/SentinelIQ-)** — AI insider threat & sensitive data-leak detection (`Cybersecurity`, `ML`)
+- **AURA** — Wearable safety & irregularity-monitoring wristband (`Seeed XIAO nRF52840`, `BLE`, `ML`)
+- **Black Hat** — Security research & cybersecurity tooling (`Cybersecurity`)
+- **SmartStack** — Full-stack software architecture & web platform (`Full-Stack`)
 
 ### Core Stack
 ![Python](https://img.shields.io/badge/Python-0F172A?style=flat-square&logo=python&logoColor=38BDF8)
