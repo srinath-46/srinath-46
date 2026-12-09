@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/header.svg" alt="Srinath L — Cybersecurity, Unsupervised ML & Full-Stack" width="100%" />
+  <img src="./assets/header.png" alt="Srinath L — Cybersecurity, Unsupervised ML & Full-Stack" width="100%" />
 </div>
 
 <br />
