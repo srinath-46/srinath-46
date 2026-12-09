@@ -10,11 +10,14 @@
 **Final-year CSE student from Chennai** building practical systems across **Cybersecurity**, **Unsupervised ML**, and **Full-Stack Web Apps**.
 
 ### Selected Projects
-- **[Fraud-Detection-Autoencoder](https://github.com/srinath-46/Fraud-Detection-Autoencoder)** — Unsupervised PyTorch anomaly detection & Streamlit console (`Python`, `PyTorch`)
-- **[SentinelIQ](https://github.com/srinath-46/SentinelIQ-)** — AI insider threat & sensitive data-leak detection (`Cybersecurity`, `ML`)
-- **AURA** — Wearable safety & irregularity-monitoring wristband (`Seeed XIAO nRF52840`, `BLE`, `ML`)
-- **Black Hat** — Security research & cybersecurity tooling (`Cybersecurity`)
-- **SmartStack** — Full-stack software architecture & web platform (`Full-Stack`)
+
+| Project | What It Does | Stack | Repo |
+|---|---|---|---|
+| **Fraud-Detection-Autoencoder** | Unsupervised PyTorch anomaly detection & Streamlit console | `Python` `PyTorch` | [Code](https://github.com/srinath-46/Fraud-Detection-Autoencoder) |
+| **SentinelIQ** | AI insider threat & sensitive data-leak detection | `Cybersecurity` `ML` | [Code](https://github.com/srinath-46/SentinelIQ-) |
+| **AURA** | Wearable safety & irregularity-monitoring wristband | `nRF52840` `BLE` `ML` | Private |
+| **Black Hat** | Security research & cybersecurity tooling | `Cybersecurity` | Private |
+| **SmartStack** | Full-stack software architecture & web platform | `Full-Stack` | Private |
 
 ### Core Stack
 ![Python](https://img.shields.io/badge/Python-0F172A?style=flat-square&logo=python&logoColor=38BDF8)
@@ -28,6 +31,8 @@
 ![Kali Linux](https://img.shields.io/badge/Kali_Linux-0F172A?style=flat-square&logo=kalilinux&logoColor=38BDF8)
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=srinath-46&show_icons=true&hide_border=true&theme=tokyonight&bg_color=0B1220&title_color=38BDF8&icon_color=22D3EE&text_color=CBD5E1" height="155" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=srinath-46&layout=compact&hide_border=true&theme=tokyonight&bg_color=0B1220&title_color=38BDF8&text_color=CBD5E1" height="155" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=srinath-46&theme=tokyonight" height="165" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=srinath-46&theme=tokyonight" height="165" />
+  <br />
+  <img src="https://streak-stats.demolab.com/?user=srinath-46&theme=tokyonight&hide_border=true&background=0B1220&ring=38BDF8&fire=22D3EE&currStreakLabel=38BDF8" height="155" />
 </div>
