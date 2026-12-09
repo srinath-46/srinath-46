@@ -12,8 +12,8 @@
   </text>
 
   <!-- Concise Description -->
-  <text x="20" y="58" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="12.5" fill="#94A3B8">Wearable safety & irregularity-monitoring</text>
-  <text x="20" y="76" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="12.5" fill="#94A3B8">wristband with BLE telemetry & ML</text>
+  <text x="20" y="58" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="12.5" fill="#94A3B8">Wearable safety &amp; irregularity-monitoring</text>
+  <text x="20" y="76" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="12.5" fill="#94A3B8">wristband with BLE telemetry &amp; ML</text>
 
   <!-- Stack Pills -->
   <rect x="20" y="94" width="79" height="22" rx="5" fill="#162036" stroke="#24324A" stroke-width="1" /><text x="59.4" y="109" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="11" fill="#CBD5E1">nRF52840</text><rect x="106" y="94" width="41" height="22" rx="5" fill="#162036" stroke="#24324A" stroke-width="1" /><text x="126.4" y="109" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="11" fill="#CBD5E1">BLE</text><rect x="154" y="94" width="33" height="22" rx="5" fill="#162036" stroke="#24324A" stroke-width="1" /><text x="170.6" y="109" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="11" fill="#CBD5E1">ML</text>

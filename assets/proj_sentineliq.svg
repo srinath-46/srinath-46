@@ -12,7 +12,7 @@
   </text>
 
   <!-- Concise Description -->
-  <text x="20" y="58" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="12.5" fill="#94A3B8">AI insider threat & sensitive data-leak</text>
+  <text x="20" y="58" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="12.5" fill="#94A3B8">AI insider threat &amp; sensitive data-leak</text>
   <text x="20" y="76" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="12.5" fill="#94A3B8">monitoring with anomaly scoring</text>
 
   <!-- Stack Pills -->

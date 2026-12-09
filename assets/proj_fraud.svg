@@ -13,7 +13,7 @@
 
   <!-- Concise Description -->
   <text x="20" y="58" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="12.5" fill="#94A3B8">Unsupervised PyTorch anomaly detection</text>
-  <text x="20" y="76" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="12.5" fill="#94A3B8">with explainability & Streamlit console</text>
+  <text x="20" y="76" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="12.5" fill="#94A3B8">with explainability &amp; Streamlit console</text>
 
   <!-- Stack Pills -->
   <rect x="20" y="94" width="64" height="22" rx="5" fill="#162036" stroke="#24324A" stroke-width="1" /><text x="51.8" y="109" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="11" fill="#CBD5E1">Python</text><rect x="91" y="94" width="71" height="22" rx="5" fill="#162036" stroke="#24324A" stroke-width="1" /><text x="126.6" y="109" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="11" fill="#CBD5E1">PyTorch</text><rect x="170" y="94" width="86" height="22" rx="5" fill="#162036" stroke="#24324A" stroke-width="1" /><text x="213.2" y="109" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="11" fill="#CBD5E1">Streamlit</text>
