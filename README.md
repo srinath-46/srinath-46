@@ -6,7 +6,7 @@
 
 <div align="center">
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-srinath--portfolio--chi.vercel.app-22C55E?style=for-the-badge&logo=vercel&logoColor=0F172A&labelColor=0F172A)](https://srinath-portfolio-chi.vercel.app)
+[![Portfolio](https://img.shields.io/badge/Portfolio-lsrinath46.is--a.dev-22C55E?style=for-the-badge&logo=vercel&logoColor=0F172A&labelColor=0F172A)](https://lsrinath46.is-a.dev/)
 [![Email](https://img.shields.io/badge/Email-l.srinath160706%40gmail.com-0F172A?style=for-the-badge&logo=gmail&logoColor=38BDF8)](mailto:l.srinath160706@gmail.com)
 
 </div>
@@ -16,7 +16,7 @@
   "name": "Srinath L",
   "location": "Chennai, India",
   "focus": ["Cybersecurity", "Anomaly Detection (PyTorch)", "Full-Stack Engineering"],
-  "portfolio": "https://srinath-portfolio-chi.vercel.app"
+  "portfolio": "https://lsrinath46.is-a.dev/"
 }
 ```
 
@@ -30,7 +30,7 @@
   <img src="./assets/proj_blackhat.svg" width="49%" alt="Black Hat" />
   <br />
   <img src="./assets/proj_smartstack.svg" width="49%" alt="SmartStack" />
-  <a href="https://srinath-portfolio-chi.vercel.app"><img src="./assets/proj_portfolio.svg" width="49%" alt="Developer Portfolio" /></a>
+  <a href="https://lsrinath46.is-a.dev/"><img src="./assets/proj_portfolio.svg" width="49%" alt="Developer Portfolio" /></a>
 </div>
 
 ### Core Stack
