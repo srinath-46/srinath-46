@@ -6,15 +6,10 @@
 
 <div align="center">
 
-[![Portfolio](https://img.shields.io/badge/PORTFOLIO-lsrinath46.is--a.dev-0D1526?style=for-the-badge&logo=vercel&logoColor=10B981&labelColor=111C33)](https://lsrinath46.is-a.dev/)
-[![Email](https://img.shields.io/badge/EMAIL-l.srinath160706%40gmail.com-0D1526?style=for-the-badge&logo=gmail&logoColor=38BDF8&labelColor=111C33)](mailto:l.srinath160706@gmail.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-0D1526?style=for-the-badge&logo=vercel&logoColor=10B981)](https://lsrinath46.is-a.dev/)
+[![Email](https://img.shields.io/badge/Email-0D1526?style=for-the-badge&logo=gmail&logoColor=38BDF8)](mailto:l.srinath160706@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0D1526?style=for-the-badge&logo=linkedin&logoColor=38BDF8)](https://www.linkedin.com/in/srinath-l-0460s)
 
-</div>
-
-<br />
-
-<div align="center">
-  <a href="https://lsrinath46.is-a.dev/"><img src="./assets/whoami.svg" width="100%" alt="srinath@kali:~/profile — System Identity" /></a>
 </div>
 
 ### // Selected Projects
