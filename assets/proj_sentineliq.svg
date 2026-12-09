@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 132" width="440" height="132" role="img" aria-label="SentinelIQ">
+  <rect x="1" y="1" width="438" height="130" rx="10" fill="#0D1526" stroke="#1E293B" stroke-width="1.5" />
+  <rect x="1" y="16" width="3.5" height="100" rx="1.75" fill="#22D3EE" />
+
+  <!-- Title & Status Badge -->
+  <text x="20" y="34" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="16" font-weight="700" fill="#F8FAFC">
+    SentinelIQ
+  </text>
+  <rect x="344" y="18" width="76" height="21" rx="10.5" fill="#22C55E" fill-opacity="0.14" stroke="#22C55E" stroke-opacity="0.45" stroke-width="1" />
+  <text x="382.2" y="32" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="10.5" font-weight="600" fill="#22C55E">
+    PUBLIC ↗
+  </text>
+
+  <!-- Concise Description -->
+  <text x="20" y="58" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="12.5" fill="#94A3B8">AI insider threat & sensitive data-leak</text>
+  <text x="20" y="76" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="12.5" fill="#94A3B8">monitoring with anomaly scoring</text>
+
+  <!-- Stack Pills -->
+  <rect x="20" y="94" width="117" height="22" rx="5" fill="#162036" stroke="#24324A" stroke-width="1" /><text x="78.4" y="109" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="11" fill="#CBD5E1">Cybersecurity</text><rect x="144" y="94" width="71" height="22" rx="5" fill="#162036" stroke="#24324A" stroke-width="1" /><text x="179.6" y="109" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="11" fill="#CBD5E1">XGBoost</text><rect x="223" y="94" width="79" height="22" rx="5" fill="#162036" stroke="#24324A" stroke-width="1" /><text x="262.4" y="109" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="11" fill="#CBD5E1">Presidio</text>
+</svg>

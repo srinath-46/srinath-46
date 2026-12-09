@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 132" width="440" height="132" role="img" aria-label="AURA">
+  <rect x="1" y="1" width="438" height="130" rx="10" fill="#0D1526" stroke="#1E293B" stroke-width="1.5" />
+  <rect x="1" y="16" width="3.5" height="100" rx="1.75" fill="#F59E0B" />
+
+  <!-- Title & Status Badge -->
+  <text x="20" y="34" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="16" font-weight="700" fill="#F8FAFC">
+    AURA
+  </text>
+  <rect x="352" y="18" width="68" height="21" rx="10.5" fill="#94A3B8" fill-opacity="0.14" stroke="#94A3B8" stroke-opacity="0.45" stroke-width="1" />
+  <text x="385.8" y="32" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="10.5" font-weight="600" fill="#94A3B8">
+    PRIVATE
+  </text>
+
+  <!-- Concise Description -->
+  <text x="20" y="58" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="12.5" fill="#94A3B8">Wearable safety & irregularity-monitoring</text>
+  <text x="20" y="76" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="12.5" fill="#94A3B8">wristband with BLE telemetry & ML</text>
+
+  <!-- Stack Pills -->
+  <rect x="20" y="94" width="79" height="22" rx="5" fill="#162036" stroke="#24324A" stroke-width="1" /><text x="59.4" y="109" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="11" fill="#CBD5E1">nRF52840</text><rect x="106" y="94" width="41" height="22" rx="5" fill="#162036" stroke="#24324A" stroke-width="1" /><text x="126.4" y="109" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="11" fill="#CBD5E1">BLE</text><rect x="154" y="94" width="33" height="22" rx="5" fill="#162036" stroke="#24324A" stroke-width="1" /><text x="170.6" y="109" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="11" fill="#CBD5E1">ML</text>
+</svg>

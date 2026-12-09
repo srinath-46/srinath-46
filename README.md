@@ -1,10 +1,10 @@
 <div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0B1220,60:111A2E,100:0284C7&height=120&section=header&text=SRINATH%20L&fontSize=38&fontColor=F8FAFC&fontAlignY=52&animation=fadeIn" width="100%" />
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1100&color=38BDF8&center=true&vCenter=true&width=680&lines=Cybersecurity+%E2%80%A2+Unsupervised+ML+%E2%80%A2+Full-Stack+Systems;Building+real-world+anomaly+detectors+%26+security+tools" alt="Role Typing Animation" />
+  <img src="./assets/header.svg" alt="Srinath L — Cybersecurity, Unsupervised ML & Full-Stack" width="100%" />
+</div>
 
 <br />
+
+<div align="center">
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-srinath--portfolio--chi.vercel.app-22C55E?style=for-the-badge&logo=vercel&logoColor=0F172A&labelColor=0F172A)](https://srinath-portfolio-chi.vercel.app)
 [![Email](https://img.shields.io/badge/Email-l.srinath160706%40gmail.com-0F172A?style=for-the-badge&logo=gmail&logoColor=38BDF8)](mailto:l.srinath160706@gmail.com)
@@ -22,14 +22,16 @@
 
 ### Selected Projects
 
-| Project | Focus | Stack | Link |
-|---|---|---|---|
-| **Fraud-Detection-Autoencoder** | Unsupervised PyTorch anomaly detection & Streamlit console | `Python` `PyTorch` | [Code](https://github.com/srinath-46/Fraud-Detection-Autoencoder) |
-| **SentinelIQ** | AI insider threat & sensitive data-leak detection | `Cybersecurity` `ML` | [Code](https://github.com/srinath-46/SentinelIQ-) |
-| **AURA** | Wearable safety & irregularity-monitoring wristband | `nRF52840` `BLE` `ML` | Private |
-| **Black Hat** | Security research & cybersecurity tooling | `Cybersecurity` | Private |
-| **SmartStack** | Full-stack software architecture & web platform | `Full-Stack` | Private |
-| **Portfolio** | Personal developer portfolio website | `TypeScript` | [Live](https://srinath-portfolio-chi.vercel.app) |
+<div align="center">
+  <a href="https://github.com/srinath-46/Fraud-Detection-Autoencoder"><img src="./assets/proj_fraud.svg" width="49%" alt="Fraud-Detection-Autoencoder" /></a>
+  <a href="https://github.com/srinath-46/SentinelIQ-"><img src="./assets/proj_sentineliq.svg" width="49%" alt="SentinelIQ" /></a>
+  <br />
+  <img src="./assets/proj_aura.svg" width="49%" alt="AURA" />
+  <img src="./assets/proj_blackhat.svg" width="49%" alt="Black Hat" />
+  <br />
+  <img src="./assets/proj_smartstack.svg" width="49%" alt="SmartStack" />
+  <a href="https://srinath-portfolio-chi.vercel.app"><img src="./assets/proj_portfolio.svg" width="49%" alt="Developer Portfolio" /></a>
+</div>
 
 ### Core Stack
 

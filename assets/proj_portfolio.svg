@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 132" width="440" height="132" role="img" aria-label="Developer Portfolio">
+  <rect x="1" y="1" width="438" height="130" rx="10" fill="#0D1526" stroke="#1E293B" stroke-width="1.5" />
+  <rect x="1" y="16" width="3.5" height="100" rx="1.75" fill="#22C55E" />
+
+  <!-- Title & Status Badge -->
+  <text x="20" y="34" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="16" font-weight="700" fill="#F8FAFC">
+    Developer Portfolio
+  </text>
+  <rect x="359" y="18" width="61" height="21" rx="10.5" fill="#22C55E" fill-opacity="0.14" stroke="#22C55E" stroke-opacity="0.45" stroke-width="1" />
+  <text x="389.4" y="32" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="10.5" font-weight="600" fill="#22C55E">
+    LIVE ↗
+  </text>
+
+  <!-- Concise Description -->
+  <text x="20" y="58" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="12.5" fill="#94A3B8">Personal showcase deployed live on</text>
+  <text x="20" y="76" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="12.5" fill="#94A3B8">Vercel with projects & contact</text>
+
+  <!-- Stack Pills -->
+  <rect x="20" y="94" width="94" height="22" rx="5" fill="#162036" stroke="#24324A" stroke-width="1" /><text x="67.0" y="109" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="11" fill="#CBD5E1">TypeScript</text><rect x="122" y="94" width="56" height="22" rx="5" fill="#162036" stroke="#24324A" stroke-width="1" /><text x="150.0" y="109" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="11" fill="#CBD5E1">React</text><rect x="186" y="94" width="64" height="22" rx="5" fill="#162036" stroke="#24324A" stroke-width="1" /><text x="217.8" y="109" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="11" fill="#CBD5E1">Vercel</text>
+</svg>
