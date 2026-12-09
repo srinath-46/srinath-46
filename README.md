@@ -1,16 +1,32 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**srinath-46/srinath-46** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1220,55:0F172A,100:0284C7&height=165&section=header&text=Srinath%20L&fontSize=44&fontColor=F8FAFC&desc=Cybersecurity%20%E2%80%A2%20AI/ML%20%E2%80%A2%20Full-Stack%20Builder&descSize=16&descColor=38BDF8&descAlignY=68&animation=fadeIn" width="100%" />
 
-Here are some ideas to get you started:
+[![Email](https://img.shields.io/badge/Email-l.srinath160706%40gmail.com-0F172A?style=for-the-badge&logo=gmail&logoColor=38BDF8)](mailto:l.srinath160706@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-srinath--46-0F172A?style=for-the-badge&logo=github&logoColor=F8FAFC)](https://github.com/srinath-46)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+</div>
+
+**Final-year CSE student from Chennai** building practical systems across **Cybersecurity**, **Unsupervised ML**, and **Full-Stack Web Apps**.
+
+### Selected Projects
+- **[Fraud-Detection-Autoencoder](https://github.com/srinath-46/Fraud-Detection-Autoencoder)** — Unsupervised PyTorch anomaly detection & Streamlit console (`Python`, `PyTorch`)
+- **[SentinelIQ-](https://github.com/srinath-46/SentinelIQ-)** — Insider threat & sensitive data-leak detection (`Cybersecurity`, `ML`)
+- **[shield-x](https://github.com/srinath-46/shield-x)** — Workplace safety monitoring platform (`TypeScript`, `IoT`)
+- **[coding-platform](https://github.com/srinath-46/coding-platform)** — Interactive coding platform (`JavaScript`)
+
+### Core Stack
+![Python](https://img.shields.io/badge/Python-0F172A?style=flat-square&logo=python&logoColor=38BDF8)
+![PyTorch](https://img.shields.io/badge/PyTorch-0F172A?style=flat-square&logo=pytorch&logoColor=EE4C2C)
+![Scikit-Learn](https://img.shields.io/badge/scikit--learn-0F172A?style=flat-square&logo=scikitlearn&logoColor=F7931E)
+![FastAPI](https://img.shields.io/badge/FastAPI-0F172A?style=flat-square&logo=fastapi&logoColor=009688)
+![TypeScript](https://img.shields.io/badge/TypeScript-0F172A?style=flat-square&logo=typescript&logoColor=3178C6)
+![React](https://img.shields.io/badge/React-0F172A?style=flat-square&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-0F172A?style=flat-square&logo=nextdotjs&logoColor=F8FAFC)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0F172A?style=flat-square&logo=postgresql&logoColor=38BDF8)
+![Kali Linux](https://img.shields.io/badge/Kali_Linux-0F172A?style=flat-square&logo=kalilinux&logoColor=38BDF8)
+
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=srinath-46&show_icons=true&hide_border=true&theme=tokyonight&bg_color=0B1220&title_color=38BDF8&icon_color=22D3EE&text_color=CBD5E1" height="155" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=srinath-46&layout=compact&hide_border=true&theme=tokyonight&bg_color=0B1220&title_color=38BDF8&text_color=CBD5E1" height="155" />
+</div>
